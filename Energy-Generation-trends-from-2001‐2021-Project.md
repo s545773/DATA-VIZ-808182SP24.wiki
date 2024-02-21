@@ -1,6 +1,6 @@
 Welcome to the DATA-VIZ-808182SP24 wiki!
 
-Link to the final report:  
+Link to the final report:  https://github.com/s545773/DATA-VIZ-808182SP24/blob/main/Rausch_Mod7FinalProject.pdf
 
 The Github Pages are stored here with the working files: https://github.com/s545773/DATA-VIZ-808182SP24
 
